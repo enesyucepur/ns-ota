@@ -1,10 +1,10 @@
 [
   {
-    "url": "https://raw.githubusercontent.com/enesyucepur/ns-ota/main/1001-1011-00000005-ns.zigbee",
-    "fileVersion": 5,
-    "fileSize": 657326,
+    "url": "https://raw.githubusercontent.com/enesyucepur/ns-ota/main/1001-1011-00000007-ns.zigbee",
+    "fileVersion": 7,
+    "fileSize": 657918,
     "manufacturerCode": 4097,
     "imageType": 4113,
-    "sha512": "fcabc70738134802dde6f0da2e30b0b53018b918c6264bcc21c69c92aa52ad484efd8a69a41d7a1dc053a313aec885d71a5bc41e8659cfd5ffc7bd247bba7c01"
+    "sha512": "8354c130a9e16bd604365bc581a998b68645184d0b3ddde9eae9f9f6b3d7bdd0a6a30fee8a9422ae925e194ae3a8ea25293fa1a314fa08cbb124c134a4db8591"
   }
 ]
